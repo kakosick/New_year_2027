@@ -8,5 +8,5 @@ window.CHRISTMAS_CONFIG = {
 
   // Optional visit counter (leave '' = no tracking at all). Free signup at goatcounter.com → put your site code here, e.g. 'myname'.
   // Then send each friend their own link:  https://YOU.github.io/REPO/?for=anna
-  goatcounter: '90022270'
+  goatcounter: ''
 };
