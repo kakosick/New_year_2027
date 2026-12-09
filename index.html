@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Code Christmas 2027</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <canvas id="scene" aria-hidden="true"></canvas>
+  <h1 id="greeting"></h1>
+
+  <!-- Browsers only allow sound after a click, so the show starts from this button -->
+  <div id="start">
+    <p class="boot">&gt; Нажмите на кнопку</p>
+    <button class="btn" id="startBtn" type="button">Start</button>
+  </div>
+
+  <nav class="tools">
+    <button id="muteBtn" type="button">Sound: on</button>
+    <button id="skipBtn" type="button">Skip intro</button>
+    <button id="replayBtn" type="button" hidden>Replay</button>
+  </nav>
+
+  <noscript><p class="nojs">This greeting is drawn entirely by JavaScript. Please enable it.</p></noscript>
+  <script src="config.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
